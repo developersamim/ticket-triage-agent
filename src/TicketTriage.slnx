@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/tests/">
+    <Project Path="tests/TicketTriage.Domain.Tests/TicketTriage.Domain.Tests.csproj" />
+    <Project Path="tests/TicketTriage.IntegrationTests/TicketTriage.IntegrationTests.csproj" />
+  </Folder>
+  <Project Path="TicketTriage.Api/TicketTriage.Api.csproj" />
+  <Project Path="TicketTriage.Application/TicketTriage.Application.csproj" />
+  <Project Path="TicketTriage.Domain/TicketTriage.Domain.csproj" />
+  <Project Path="TicketTriage.Infrastructure/TicketTriage.Infrastructure.csproj" />
+  <Project Path="TicketTriage.Jobs/TicketTriage.Jobs.csproj" />
+</Solution>
